@@ -1,0 +1,38 @@
+# Environment files; keep placeholder examples
+.env
+.env.*
+!.env.example
+
+# Python environments and generated files
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage*
+htmlcov/
+
+# Node, caches, and build output
+node_modules/
+.cache/
+.vite/
+dist/
+build/
+coverage/
+*.tsbuildinfo
+
+# Temporary and log files
+*.log
+*.tmp
+*.temp
+tmp/
+temp/
+
+# Private key material
+*.pem
+*.key
+*.p12
+*.pfx
